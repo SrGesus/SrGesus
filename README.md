@@ -13,7 +13,7 @@ Rust enjoyer 🦀
 
 # Languages and Tools:
 <p>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=srgesus&show_icons=true&locale=en&layout=compact&theme=dark&hide=shell,jupyter%20notebook,TeX" alt="srgesus" /></p>
+<img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=srgesus&show_icons=true&locale=en&layout=compact&theme=dark&hide=shell,jupyter%20notebook,TeX" alt="srgesus" /></p>
 
 <p align="center"> 
 <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
@@ -31,6 +31,6 @@ Rust enjoyer 🦀
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=srgesus&theme=dark" alt="srgesus" /></p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=srgesus&show_icons=true&locale=en&theme=dark" alt="srgesus" /></p>
+<p><img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api?username=srgesus&show_icons=true&locale=en&theme=dark" alt="srgesus" /></p>
 
 </div>
